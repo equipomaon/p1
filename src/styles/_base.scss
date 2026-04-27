@@ -1,0 +1,10 @@
+// Variables
+$color-primario: #db9834;
+$espaciado: 16px;
+
+// Mixin
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

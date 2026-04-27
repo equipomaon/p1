@@ -1,0 +1,11 @@
+@use './base' as *;
+
+.box {
+  background-color: $color-primario;
+  padding: $espaciado;
+
+  @include flex-center;
+
+  height: 200px;
+  color: white;
+}
